@@ -1,0 +1,69 @@
+body{
+    font-family: 'Times New Roman', Times, sans-serif;
+    background-color: beige;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    color:#dddddd;
+}
+
+h2,h3{
+    color: #0056b3;
+
+}
+header{
+    background-color: #4c8bcf;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+header img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: block;
+    margin: 15px auto;
+}
+
+#formacion{
+    background-color: #ffffff;
+    border:1px solid #dddddd;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+#sobre-mi, #habilidades, #proyectos{
+    background-color: #ffffff;
+    border:1px solid #dddddd;
+    padding: 30px;
+    margin: 30px;
+    border-radius: 7px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+}
+
+.destacado{
+    background-color: #e2f0ff;
+    padding: 15px;
+    border-left: 4px solid #0056b3;
+    font-weight: 500;
+}
+
+.tabla-bonita{
+    width:100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabla-bonita th{
+    border: 1px solid #cccccc;
+    padding: 1px;
+    text-align: left;
+}
